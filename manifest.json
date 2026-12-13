@@ -1,0 +1,27 @@
+{
+  "name": "クロッキー｜クロッキー練習タイマー",
+  "short_name": "クロッキー",
+  "description": "「30秒×10」「1分×5」「2分×3」「5分×2」などの組み合わせ（自由に作れる）で、ポーズ資料を順に大きく表示し、残り時間・終わりの合図音・休けいを自動で進めます。資料は、関節の角度から作るマネキン人形のポーズ（立つ・歩く・走る・すわる",
+  "id": "/croquis/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#57534e",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
